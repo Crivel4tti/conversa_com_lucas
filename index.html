@@ -1,0 +1,49 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma Conversa com Lucas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script type="importmap">
+    {
+      "imports": {
+        "canvas-confetti": "https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/+esm"
+      }
+    }
+    </script>
+</head>
+<body>
+    <div id="game-container" class="vignette">
+        <div id="start-screen">
+            <h1>Uma Conversa com Lucas</h1>
+            <p>Uma experiência interativa sobre empatia e escuta.</p>
+            <button id="start-button">Iniciar</button>
+        </div>
+
+        <div id="game-screen" class="hidden">
+            <div id="character-area">
+                <img id="lucas-expression" src="lucas_neutro.png" alt="Lucas, um jovem de 22 anos, com uma expressão neutra e cansada.">
+            </div>
+            <div id="dialogue-box">
+                <p id="character-name">Lucas</p>
+                <p id="dialogue-text"></p>
+            </div>
+            <div id="options-box">
+                <!-- As opções de diálogo serão inseridas aqui -->
+            </div>
+        </div>
+
+        <div id="end-screen" class="hidden">
+            <h2 id="end-title"></h2>
+            <p id="end-message"></p>
+            <p id="final-reflection" class="reflection"></p>
+            <p id="score-display" class="reflection"></p>
+            <button id="restart-button">Jogar Novamente</button>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
